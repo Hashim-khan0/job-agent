@@ -1,11 +1,10 @@
-# My profile (sample: replace with your own)
+# My profile 
 
-This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Hashim rasheed
+- City: Peshawar, Pakistan (looking for remote work)
+- Looking for: looking for full stack developer jobs
+- Skills: Python, SQL, Git, html, css, javascript, react, node.js
+- Projects: Growthify digitally helps to grow your bussiness online
+- Experience: 1 Year of freelance 
 - Languages: Urdu, English
